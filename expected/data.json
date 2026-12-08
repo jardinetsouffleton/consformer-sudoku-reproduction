@@ -1,0 +1,30 @@
+{
+  "url": "https://drive.usercontent.google.com/download?id=1WP-g_7yXl0yKSbQkUAaICYVHEpJF7dgH&export=download&confirm=t",
+  "archive_sha256": "ea84361dec419c968f7a44401e18928e8cf0a9f0790e4fa60ee8a20706b2614d",
+  "files": {
+    "labels_39_50_test.pt": {
+      "bytes": 29161230,
+      "sha256": "a4ec07c6e587bffb2fb706fbb94175b4d26f4e99e17f172683fa84800233d2e8"
+    },
+    "labels_39_50_train.pt": {
+      "bytes": 29161235,
+      "sha256": "fce16ecd19770eb1636c211c885df48f69a72c5a33c6af89f16258bd55b2e9f8"
+    },
+    "sudoku_39_50_test.pt": {
+      "bytes": 29161230,
+      "sha256": "a2caee5fdcf84a4f40de429fdca54bf9d9a05178af87fd6a48d3c4c61890b082"
+    },
+    "sudoku_39_50_train.pt": {
+      "bytes": 29161235,
+      "sha256": "a87e1c7717f5ec4c2c0c63d6eba11140ad5160d7faabd03a81e51079ec6a91b6"
+    },
+    "labels_47_64_test.pt": {
+      "bytes": 52489329,
+      "sha256": "08f37db838876a6700d8a1c542040d3a32f1e78d5a37bc2309061a841d712be8"
+    },
+    "sudoku_47_64_test.pt": {
+      "bytes": 52489339,
+      "sha256": "8ae26253fb7ab71d8c836fe6c111f9c7faf7dd6e3c8f556ad738801b55af6fa7"
+    }
+  }
+}

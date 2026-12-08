@@ -1,0 +1,1 @@
+https://github.com/jardinetsouffleton/consformer-sudoku-reproduction/releases/download/v1.0.0/sudoku-paper-best.pt

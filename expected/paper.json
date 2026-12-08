@@ -1,0 +1,133 @@
+{
+  "arm": "paper",
+  "selected_epoch": 4970,
+  "train_seed": 1479,
+  "eval_seed_base": 2861,
+  "checkpoint_sha256": "8122b67428fedb2e7cc22ddd74c6a6504c1e6b425b2438278060d299fd1ba5ee",
+  "results": {
+    "id": {
+      "1": {
+        "solved_by_step": 0,
+        "solved_at_step": 0,
+        "total": 1000,
+        "pct": 0.0
+      },
+      "2": {
+        "solved_by_step": 0,
+        "solved_at_step": 0,
+        "total": 1000,
+        "pct": 0.0
+      },
+      "5": {
+        "solved_by_step": 10,
+        "solved_at_step": 10,
+        "total": 1000,
+        "pct": 1.0
+      },
+      "10": {
+        "solved_by_step": 225,
+        "solved_at_step": 223,
+        "total": 1000,
+        "pct": 22.5
+      },
+      "50": {
+        "solved_by_step": 945,
+        "solved_at_step": 917,
+        "total": 1000,
+        "pct": 94.5
+      },
+      "100": {
+        "solved_by_step": 994,
+        "solved_at_step": 964,
+        "total": 1000,
+        "pct": 99.4
+      },
+      "200": {
+        "solved_by_step": 999,
+        "solved_at_step": 972,
+        "total": 1000,
+        "pct": 99.9
+      },
+      "500": {
+        "solved_by_step": 1000,
+        "solved_at_step": 958,
+        "total": 1000,
+        "pct": 100.0
+      },
+      "1000": {
+        "solved_by_step": 1000,
+        "solved_at_step": 963,
+        "total": 1000,
+        "pct": 100.0
+      },
+      "2000": {
+        "solved_by_step": 1000,
+        "solved_at_step": 974,
+        "total": 1000,
+        "pct": 100.0
+      }
+    },
+    "ood": {
+      "1": {
+        "solved_by_step": 0,
+        "solved_at_step": 0,
+        "total": 18000,
+        "pct": 0.0
+      },
+      "2": {
+        "solved_by_step": 0,
+        "solved_at_step": 0,
+        "total": 18000,
+        "pct": 0.0
+      },
+      "5": {
+        "solved_by_step": 0,
+        "solved_at_step": 0,
+        "total": 18000,
+        "pct": 0.0
+      },
+      "10": {
+        "solved_by_step": 43,
+        "solved_at_step": 41,
+        "total": 18000,
+        "pct": 0.2388888888888889
+      },
+      "50": {
+        "solved_by_step": 1889,
+        "solved_at_step": 1613,
+        "total": 18000,
+        "pct": 10.494444444444444
+      },
+      "100": {
+        "solved_by_step": 3848,
+        "solved_at_step": 2947,
+        "total": 18000,
+        "pct": 21.377777777777776
+      },
+      "200": {
+        "solved_by_step": 5970,
+        "solved_at_step": 4038,
+        "total": 18000,
+        "pct": 33.166666666666664
+      },
+      "500": {
+        "solved_by_step": 8658,
+        "solved_at_step": 4858,
+        "total": 18000,
+        "pct": 48.1
+      },
+      "1000": {
+        "solved_by_step": 10333,
+        "solved_at_step": 4992,
+        "total": 18000,
+        "pct": 57.40555555555556
+      },
+      "2000": {
+        "solved_by_step": 11660,
+        "solved_at_step": 4995,
+        "total": 18000,
+        "pct": 64.77777777777777
+      }
+    }
+  }
+}
